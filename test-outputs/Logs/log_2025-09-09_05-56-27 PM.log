@@ -1,0 +1,15 @@
+[7evel] 09-09-2025 17:56:27 [main] [Pages.P02_LandingPage.setAddedProductsToCart3(P02_LandingPage.java:45)] - Random product index on screen: 1
+[7evel] 09-09-2025 17:56:31 [main] [Pages.P02_LandingPage.setAddedProductsToCart3(P02_LandingPage.java:45)] - Random product index on screen: 0
+[7evel] 09-09-2025 17:56:35 [main] [Pages.P02_LandingPage.setAddedProductsToCart3(P02_LandingPage.java:45)] - Random product index on screen: 0
+[7evel] 09-09-2025 17:56:38 [main] [Pages.P02_LandingPage.setAddedProductsToCart3(P02_LandingPage.java:53)] - counter value : 3
+[7evel] 09-09-2025 17:56:41 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:31)] - the number of the products in the cart : 3
+[7evel] 09-09-2025 17:56:41 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:36)] - the price as a float number 160.97
+[7evel] 09-09-2025 17:56:41 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:36)] - the price as a float number 120.0
+[7evel] 09-09-2025 17:56:42 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:36)] - the price as a float number 110.0
+[7evel] 09-09-2025 17:56:42 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:39)] - the calculated total price is : 390.97
+[7evel] 09-09-2025 17:56:42 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:31)] - the number of the products in the cart : 3
+[7evel] 09-09-2025 17:56:42 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:36)] - the price as a float number 160.97
+[7evel] 09-09-2025 17:56:42 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:36)] - the price as a float number 120.0
+[7evel] 09-09-2025 17:56:42 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:36)] - the price as a float number 110.0
+[7evel] 09-09-2025 17:56:42 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:39)] - the calculated total price is : 390.97
+[7evel] 09-09-2025 17:56:43 [main] [Pages.P03_CartPage.gettingTotalPriceFromCart(P03_CartPage.java:46)] - the total price from the cart page : $ 390.97

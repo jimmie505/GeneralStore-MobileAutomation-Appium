@@ -1,0 +1,2 @@
+[7evel] 12-09-2025 19:31:28 [main] [Listeners.ITest.onTestFailure(ITest.java:16)] - TC null failed
+[7evel] 12-09-2025 19:33:39 [main] [Pages.P01_UserInfoPage.gettingErrorMsg(P01_UserInfoPage.java:82)] - the error msg is : Please enter your name

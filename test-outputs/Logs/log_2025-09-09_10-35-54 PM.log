@@ -1,0 +1,8 @@
+[7evel] 09-09-2025 22:35:55 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:39)] - number of product in list : 2
+[7evel] 09-09-2025 22:35:55 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:47)] - Random product index on screen: 1
+[7evel] 09-09-2025 22:35:58 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:39)] - number of product in list : 3
+[7evel] 09-09-2025 22:35:58 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:47)] - Random product index on screen: 2
+[7evel] 09-09-2025 22:36:01 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:39)] - number of product in list : 3
+[7evel] 09-09-2025 22:36:01 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:47)] - Random product index on screen: 1
+[7evel] 09-09-2025 22:36:04 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:55)] - counter value : 3
+[7evel] 09-09-2025 22:36:05 [main] [Pages.P02_LandingPage.gettingNumberFromCartIcon(P02_LandingPage.java:61)] - number on cart icon is : 3

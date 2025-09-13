@@ -1,0 +1,14 @@
+[7evel] 11-09-2025 17:51:59 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:46)] - number of product in list : 2
+[7evel] 11-09-2025 17:51:59 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:54)] - Random product index on screen: 0
+[7evel] 11-09-2025 17:52:03 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:46)] - number of product in list : 2
+[7evel] 11-09-2025 17:52:03 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:54)] - Random product index on screen: 1
+[7evel] 11-09-2025 17:52:06 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:46)] - number of product in list : 3
+[7evel] 11-09-2025 17:52:06 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:54)] - Random product index on screen: 0
+[7evel] 11-09-2025 17:52:09 [main] [Pages.P02_LandingPage.setAddedProductsToCart(P02_LandingPage.java:62)] - counter value : 3
+[7evel] 11-09-2025 17:52:13 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:37)] - the number of the products in the cart : 1
+[7evel] 11-09-2025 17:52:13 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:42)] - the price as a float number 120.0
+[7evel] 11-09-2025 17:52:13 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:45)] - the calculated total price is : 120.0
+[7evel] 11-09-2025 17:52:13 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:37)] - the number of the products in the cart : 1
+[7evel] 11-09-2025 17:52:14 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:42)] - the price as a float number 120.0
+[7evel] 11-09-2025 17:52:14 [main] [Pages.P03_CartPage.gettingAllProductPrices(P03_CartPage.java:45)] - the calculated total price is : 120.0
+[7evel] 11-09-2025 17:52:14 [main] [Pages.P03_CartPage.gettingTotalPriceFromCart(P03_CartPage.java:52)] - the total price from the cart page : $ 120.0
